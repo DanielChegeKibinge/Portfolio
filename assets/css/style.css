@@ -1000,6 +1000,33 @@ section .container {
   }
 }
 
+.cv-section {
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.cv-section iframe {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.download-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.download-btn:hover {
+  background-color: #0056b3;
+}
+
+
 /*--------------------------------------------------------------
 # Credits
 --------------------------------------------------------------*/
